@@ -1,0 +1,13 @@
+1000 dan ko'p pul sarflagan foydalanuvchilar ro'yxatini qaytaruvchi API endpoint yozish.
+
+[
+  {
+    "user_id": 1,
+    "first_name": "John",
+    "last_name": "Doe",
+    "display_name": "John Doe",
+    "last_login_action": "LOGIN",
+    "last_login_time": "2024-01-15T10:30:00",
+    "total_spent": 5000.50
+  }
+]

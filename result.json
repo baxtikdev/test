@@ -1,0 +1,29 @@
+[
+    {
+      "user_id": 73223,
+      "first_name": "Name73223",
+      "last_name": "Last73223",
+      "display_name": "Name73223 Last73223",
+      "last_login_action": "LOGIN",
+      "last_login_time": "2025-11-05T14:06:46.825755+05:00",
+      "total_spent": 8648.52
+    },
+    {
+      "user_id": 20246,
+      "first_name": "Name20246",
+      "last_name": "Last20246",
+      "display_name": "Name20246 Last20246",
+      "last_login_action": "LOGIN",
+      "last_login_time": "2025-11-01T07:46:30.707931+05:00",
+      "total_spent": 8607.3
+    },
+    {
+      "user_id": 37479,
+      "first_name": "Name37479",
+      "last_name": "Last37479",
+      "display_name": "Name37479 Last37479",
+      "last_login_action": "LOGIN",
+      "last_login_time": "2025-11-24T13:28:24.225327+05:00",
+      "total_spent": 8534.43
+    }
+]
